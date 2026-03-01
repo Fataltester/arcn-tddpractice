@@ -41,4 +41,3 @@ tdd-java-lab/
 cd tdd-java-lab
 mvn clean test
 ```
-
